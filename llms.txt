@@ -1,0 +1,23 @@
+# OpenGK ECU Reverse Engineering: Siemens SIMK43 (5WY19) KiCad schematic
+
+> Open-source, complete KiCad schematic and traced PCB of the Siemens VDO SIMK43 engine control unit (hardware 5WY19), used in the Hyundai GK Tiburon / Coupe / Tuscani 2.0 Beta (G4GC) and related Hyundai / Kia vehicles. Most of it also applies to SIMK41. Licensed GPL-3.0. Part of OpenGK.org.
+
+Key facts:
+- MCU: Infineon (Siemens) C167, 16-bit. Firmware flash: AM29F400BB (4 Mbit, parallel).
+- Drivers: 3x MC33385 (custom marked ST ATM38E / Motorola TY94085DH) for injectors, idle speed actuator, purge, canister close, O2 heaters, CVVT; HIP0045 (marked ST ATM39B) for main/fuel pump/fan/A-C relays, MIL, tachometer.
+- Knock: TPIC8101. Ignition: 2x ISL9V5036 IGBTs. CAN: PCA82C250. Power supply: A2C20219.
+- The SPI bus (MCU pins 75 MRST, 76 MTSR, 80 SCLK) daisy-chains the driver ICs; chip selects come through a 74HCT574 latch.
+
+## Files
+- [README](README.md): overview, sheet list, part list, how to open
+- [KiCad project](5wy19/5wy19_converted.kicad_pro): open with KiCad 9+
+- [Root schematic](5wy19/5wy19_converted.kicad_sch): hierarchical; sheets MCU, flash, pwr, can, igadrv, knockctrl, iodriv, logic_ic, sensor_logic, connector
+- [Netlist](5wy19/5wy19_converted.net): every component and net, plain text, easiest file to parse
+- [Custom-marked IC pinouts](5wy19/Unknown%20ICs%20Pinout%20and%20Connections.txt): pin-to-MCU and pin-to-harness mapping of the driver and knock ICs
+- [Datasheets](5wy19/datasheets/)
+
+## Related
+- [Custom SIMK43 firmware](https://github.com/OpenGK-org/opengk-custom-firmware)
+- [Tuning definitions (XDF, ADX, DBC) and stock firmware](https://github.com/OpenGK-org/opengk-simk)
+- [GKFlasher, OBD-II flashing tool](https://github.com/Dante383/GKFlasher)
+- [Ghidra scripts](https://github.com/OpenGK-org/ghidra_scripts)

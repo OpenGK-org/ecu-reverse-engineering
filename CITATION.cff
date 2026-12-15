@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this schematic, please cite it as below."
+title: "OpenGK ECU Reverse Engineering: Siemens SIMK43 (5WY19) KiCad schematic and PCB"
+abstract: "Open-source KiCad schematic and traced PCB layout of the Siemens VDO SIMK43 engine control unit (hardware 5WY19) used in Hyundai and Kia vehicles."
+authors:
+  - name: "OpenGK.org contributors"
+repository-code: "https://github.com/OpenGK-org/ecu-reverse-engineering"
+license: GPL-3.0
+keywords:
+  - ECU
+  - engine control unit
+  - SIMK43
+  - SIMK41
+  - Siemens VDO
+  - Hyundai
+  - Kia
+  - KiCad
+  - schematic
+  - reverse engineering
+  - C167
