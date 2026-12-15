@@ -5,7 +5,7 @@
     (tool "Eeschema 9.0.5")
     (sheet (number "1") (name "/") (tstamps "/")
       (title_block
-        (title "SMIK43 5WY19 Rev. Eng")
+        (title "SIMK43 5WY19 Rev. Eng")
         (company)
         (rev "1.0")
         (date "2025-10-28")
@@ -21,7 +21,7 @@
         (comment (number "9") (value ""))))
     (sheet (number "2") (name "/MCU/") (tstamps "/145007d0-27ba-4f49-89d1-395ce4dfce9f/")
       (title_block
-        (title "SMIK43 5WY19 Rev. Eng")
+        (title "SIMK43 5WY19 Rev. Eng")
         (company)
         (rev "1.0")
         (date "2025-10-28")
@@ -37,7 +37,7 @@
         (comment (number "9") (value ""))))
     (sheet (number "3") (name "/Connectors/") (tstamps "/bc4d73a4-42bb-41fb-9a50-e228e89a451a/")
       (title_block
-        (title "SMIK43 5WY19 Rev. Eng")
+        (title "SIMK43 5WY19 Rev. Eng")
         (company)
         (rev "1.0")
         (date "2025-10-28")
@@ -53,7 +53,7 @@
         (comment (number "9") (value ""))))
     (sheet (number "4") (name "/CANBUS/") (tstamps "/bcea594f-5802-461c-b871-25b4e6f18846/")
       (title_block
-        (title "SMIK43 5WY19 Rev. Eng")
+        (title "SIMK43 5WY19 Rev. Eng")
         (company)
         (rev "1.0")
         (date "2025-10-28")
@@ -69,7 +69,7 @@
         (comment (number "9") (value ""))))
     (sheet (number "5") (name "/IO Drivers/") (tstamps "/f88e46d2-0cde-4bed-8405-a12b94d56d1d/")
       (title_block
-        (title "SMIK43 5WY19 Rev. Eng")
+        (title "SIMK43 5WY19 Rev. Eng")
         (company)
         (rev "1.0")
         (date "2025-10-28")
@@ -85,7 +85,7 @@
         (comment (number "9") (value ""))))
     (sheet (number "6") (name "/Knock Control/") (tstamps "/b6ba1acc-1008-49db-a1a5-782b46549b03/")
       (title_block
-        (title "SMIK43 5WY19 Rev. Eng")
+        (title "SIMK43 5WY19 Rev. Eng")
         (company)
         (rev "1.0")
         (date "2025-10-28")
@@ -101,7 +101,7 @@
         (comment (number "9") (value ""))))
     (sheet (number "7") (name "/Ignition Coil Driver/") (tstamps "/3c1d2749-c93e-417f-8348-409e066cb267/")
       (title_block
-        (title "SMIK43 5WY19 Rev. Eng")
+        (title "SIMK43 5WY19 Rev. Eng")
         (company)
         (rev "1.0")
         (date "2025-10-28")
@@ -117,7 +117,7 @@
         (comment (number "9") (value ""))))
     (sheet (number "8") (name "/Flash Memory/") (tstamps "/133c64e9-fbfa-4356-988e-c005746342d3/")
       (title_block
-        (title "SMIK43 5WY19 Rev. Eng")
+        (title "SIMK43 5WY19 Rev. Eng")
         (company)
         (rev "1.0")
         (date "2025-10-28")
@@ -133,7 +133,7 @@
         (comment (number "9") (value ""))))
     (sheet (number "9") (name "/Power Supply/") (tstamps "/c4e8148c-e0d9-424a-a1b0-b7edb94ab807/")
       (title_block
-        (title "SMIK43 5WY19 Rev. Eng")
+        (title "SIMK43 5WY19 Rev. Eng")
         (company)
         (rev "1.0")
         (date "2025-10-28")
@@ -149,7 +149,7 @@
         (comment (number "9") (value ""))))
     (sheet (number "10") (name "/Sensor Logic/") (tstamps "/8db61b77-fa8b-407d-9bc3-1590cbdd5646/")
       (title_block
-        (title "SMIK43 5WY19 Rev. Eng")
+        (title "SIMK43 5WY19 Rev. Eng")
         (company)
         (rev "1.0")
         (date "2025-10-28")
@@ -165,7 +165,7 @@
         (comment (number "9") (value ""))))
     (sheet (number "11") (name "/Logic ICs/") (tstamps "/21a6ac61-dfba-469d-ae39-678661793657/")
       (title_block
-        (title "SMIK43 5WY19 Rev. Eng")
+        (title "SIMK43 5WY19 Rev. Eng")
         (company)
         (rev "1.0")
         (date "2025-10-28")
