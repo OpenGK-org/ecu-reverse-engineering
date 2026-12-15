@@ -7,6 +7,10 @@ Part of [OpenGK.org](https://github.com/OpenGK-org), the open-source project for
 (Tiburon / Coupe / Tuscani) platform. As far as we know this is one of the first, if not the first,
 complete public schematic of a factory OEM petrol ECU.
 
+[![SIMK43 5WY19 ECU schematic: Infineon C167 MCU sheet and MC33385 / HIP0045 IO driver sheet](docs/simk43-5wy19-schematic-preview.png)](docs/SIMK43_5WY19_schematic.pdf)
+
+**[📄 View the full schematic as PDF (11 pages, searchable)](docs/SIMK43_5WY19_schematic.pdf)** — no KiCad needed.
+
 > **Keywords:** SIMK43 schematic, SIMK41 schematic, 5WY19 ECU, Siemens VDO ECU pinout, Hyundai ECU
 > schematic, Kia ECU schematic, Hyundai Tiburon ECU, Hyundai Coupe GK ECU, Hyundai Tuscani ECU,
 > Infineon C167 ECU, ECU reverse engineering, ECU hardware, KiCad ECU, open-source ECU PCB, engine
@@ -18,6 +22,8 @@ complete public schematic of a factory OEM petrol ECU.
 
 | Path | What it is |
 |---|---|
+| [`docs/SIMK43_5WY19_schematic.pdf`](docs/SIMK43_5WY19_schematic.pdf) | Full schematic as PDF, one page per sheet |
+| [`docs/svg/`](docs/svg) | Each schematic sheet as SVG (zoomable in the browser) |
 | [`5wy19/5wy19_converted.kicad_pro`](5wy19/5wy19_converted.kicad_pro) | KiCad project. Open this file. |
 | [`5wy19/5wy19_converted.kicad_sch`](5wy19/5wy19_converted.kicad_sch) | Root schematic (hierarchical, 10 sub-sheets, see below) |
 | [`5wy19/5wy19_converted.kicad_pcb`](5wy19/5wy19_converted.kicad_pcb) | PCB layout traced from the real board |
@@ -29,24 +35,24 @@ complete public schematic of a factory OEM petrol ECU.
 
 ### Schematic sheets
 
-| Sheet | File | Contents |
-|---|---|---|
-| MCU | [`MCU.kicad_sch`](5wy19/MCU.kicad_sch) | Infineon (Siemens) **C167** 16-bit microcontroller, clock, reset |
-| Flash Memory | [`flash.kicad_sch`](5wy19/flash.kicad_sch) | **AM29F400BB** 4 Mbit parallel flash (the firmware / calibration you read and write when tuning) |
-| Power Supply | [`pwr.kicad_sch`](5wy19/pwr.kicad_sch) | **A2C20219** ECU power supply / regulator IC |
-| CANBUS | [`can.kicad_sch`](5wy19/can.kicad_sch) | **PCA82C250** CAN transceiver, **B82793** common-mode choke |
-| Ignition Coil Driver | [`igadrv.kicad_sch`](5wy19/igadrv.kicad_sch) | **ISL9V5036** ignition IGBTs |
-| Knock Control | [`knockctrl.kicad_sch`](5wy19/knockctrl.kicad_sch) | **TPIC8101** knock sensor interface |
-| IO Drivers | [`iodriv.kicad_sch`](5wy19/iodriv.kicad_sch) | **MC33385** low-side drivers (injectors, idle control, purge, O2 heaters, CVVT), **HIP0045** relay/lamp drivers |
-| Logic ICs | [`logic_ic.kicad_sch`](5wy19/logic_ic.kicad_sch) | 74HCT574 / 74HC32 / 74HC08 glue logic, chip selects |
-| Sensor Logic | [`sensor_logic.kicad_sch`](5wy19/sensor_logic.kicad_sch) | Sensor input conditioning: crank (CKP), cam (CMP), MAF, IAT, coolant and oil temperature, TPS, upstream/downstream O2, fuel tank pressure, vehicle and wheel speed, A/C switches |
-| Connectors | [`connector.kicad_sch`](5wy19/connector.kicad_sch) | Vehicle harness connector pinout |
+| Sheet | View | KiCad source | Contents |
+|---|---|---|---|
+| MCU | [SVG](docs/svg/simk43-5wy19-mcu.svg) | [`MCU.kicad_sch`](5wy19/MCU.kicad_sch) | Infineon (Siemens) **SAK-C167CS-LM** 16-bit microcontroller, clock, reset |
+| Flash Memory | [SVG](docs/svg/simk43-5wy19-flash-memory.svg) | [`flash.kicad_sch`](5wy19/flash.kicad_sch) | **AM29F400BB** 4 Mbit parallel flash (the firmware / calibration you read and write when tuning) |
+| Power Supply | [SVG](docs/svg/simk43-5wy19-power-supply.svg) | [`pwr.kicad_sch`](5wy19/pwr.kicad_sch) | **A2C20219** ECU power supply / regulator IC |
+| CANBUS | [SVG](docs/svg/simk43-5wy19-canbus.svg) | [`can.kicad_sch`](5wy19/can.kicad_sch) | **PCA82C250** CAN transceiver, **B82793** common-mode choke |
+| Ignition Coil Driver | [SVG](docs/svg/simk43-5wy19-ignition-coil-driver.svg) | [`igadrv.kicad_sch`](5wy19/igadrv.kicad_sch) | **ISL9V5036** ignition IGBTs |
+| Knock Control | [SVG](docs/svg/simk43-5wy19-knock-control.svg) | [`knockctrl.kicad_sch`](5wy19/knockctrl.kicad_sch) | **TPIC8101** knock sensor interface |
+| IO Drivers | [SVG](docs/svg/simk43-5wy19-io-drivers.svg) | [`iodriv.kicad_sch`](5wy19/iodriv.kicad_sch) | **MC33385** low-side drivers (injectors, idle control, purge, O2 heaters, CVVT), **HIP0045** relay/lamp drivers |
+| Logic ICs | [SVG](docs/svg/simk43-5wy19-logic-ics.svg) | [`logic_ic.kicad_sch`](5wy19/logic_ic.kicad_sch) | 74HCT574 / 74HC32 / 74HC08 glue logic, chip selects |
+| Sensor Logic | [SVG](docs/svg/simk43-5wy19-sensor-logic.svg) | [`sensor_logic.kicad_sch`](5wy19/sensor_logic.kicad_sch) | Sensor input conditioning: crank (CKP), cam (CMP), MAF, IAT, coolant and oil temperature, TPS, upstream/downstream O2, fuel tank pressure, vehicle and wheel speed, A/C switches |
+| Connectors | [SVG](docs/svg/simk43-5wy19-connectors.svg) | [`connector.kicad_sch`](5wy19/connector.kicad_sch) | Vehicle harness connector pinout |
 
 ### Main parts identified
 
 | Function | Part on board | Generic equivalent |
 |---|---|---|
-| Microcontroller | C167 | Infineon (Siemens) C167 family |
+| Microcontroller | SAK-C167CS-LM | Infineon (Siemens) C167CS |
 | Program / calibration flash | AM29F400BB-90SC | AMD / Spansion Am29F400B |
 | Low-side driver (×3) | ST ATM38E, Motorola TY94085DH | NXP / Motorola **MC33385** |
 | Relay / lamp driver | ST ATM39B | Renesas / Intersil **HIP0045** |
@@ -77,6 +83,19 @@ complete public schematic of a factory OEM petrol ECU.
 3. Open `5wy19/5wy19_converted.kicad_pro`. Symbols are embedded in the schematic, so it opens without
    extra setup. To reuse the custom parts in your own designs, add `5wy19/libraries/SIMK43.kicad_sym`,
    `5wy19/libraries/c167.kicad_sym` and `5wy19/libraries/C167.pretty` to your library tables.
+
+### Regenerating the PDF and SVG exports
+
+After editing the schematic, refresh `docs/` with `kicad-cli` (on a Flatpak install, use
+`flatpak run --command=kicad-cli org.kicad.KiCad` in place of `kicad-cli`):
+
+```bash
+kicad-cli sch export pdf 5wy19/5wy19_converted.kicad_sch -o docs/SIMK43_5WY19_schematic.pdf
+kicad-cli sch export svg 5wy19/5wy19_converted.kicad_sch -o docs/svg
+```
+
+SVG files come out named after the sheet (`5wy19_converted-MCU.svg`). Rename them to the
+`simk43-5wy19-<sheet>.svg` names linked above.
 
 ## Why this exists
 
